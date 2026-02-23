@@ -1,4 +1,3 @@
-cat > ~/Documents/TGApp/src/config/theme.ts << 'EOF'
 export const COLORS = {
   background:   '#0d1117',
   card:         '#161b22',
@@ -14,4 +13,3 @@ export const COLORS = {
   textMuted:    '#484f58',
   overlay:      'rgba(13,17,23,0.92)',
 };
-EOF
