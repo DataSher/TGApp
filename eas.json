@@ -1,0 +1,9 @@
+cat > ~/Documents/TGApp/eas.json << 'EOF'
+{
+  "cli": { "version": ">= 5.9.1" },
+  "build": {
+    "preview": { "android": { "buildType": "apk" } },
+    "production": { "android": { "buildType": "app-bundle" } }
+  }
+}
+EOF

@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "DCS Reporter",
+    "slug": "dcs-reporter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "resizeMode": "contain", "backgroundColor": "#0d1117" },
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#0d1117" },
+      "package": "com.yourcompany.dcsreporter",
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE", "READ_MEDIA_IMAGES"]
+    },
+    "plugins": [
+      ["expo-image-picker", {
+        "photosPermission": "Allow DCS Reporter to access photos.",
+        "cameraPermission": "Allow DCS Reporter to use the camera."
+      }]
+    ]
+  }
+}
